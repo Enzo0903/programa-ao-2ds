@@ -1,0 +1,71 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.semaforo{
+    width: 220px;
+    height: 500px;
+    background-color: black;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: auto;
+    margin-top: 30px;
+}
+.verde, .amarelo, .vermelho{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.verde{
+    background-color: green;
+}
+.verde:hover{
+    box-shadow: 0px 0px 20px 5px green;
+}
+.amarelo{
+    background-color: yellow;
+}
+.amarelo:hover{
+    box-shadow: 0px 0px 20px 5px yellow;
+}
+.vermelho{
+    background-color: red;
+}
+.vermelho:hover{
+    box-shadow: 0px 0px 20px 5px red;
+}
+.cparado{
+    width: 400px;
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+    display: none;
+}
+.correndo{
+    width: 400px;
+    display: flex;
+    margin: auto;
+    margin-top: -px50;
+    display:none;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: none;
+    margin-top: 2%;
+}
+.devagar{
+    width: 300px;
+    display: flex;
+    margin: auto;
+    margin-top: 100px;
+    display:none;
+}

@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.btn{
+    position: absolute;
+    right: 30%;
+    font-size: medium;
+    border-radius: 5px;
+    height: 5%;
+    width: 7%;
+    background-color: #383636;
+    color: #fff;
+    border-color: #fff;
+    cursor: pointer;
+}
